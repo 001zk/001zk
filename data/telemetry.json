@@ -1,6 +1,6 @@
 {
   "public_repos": 19,
-  "followers": 29,
+  "followers": 28,
   "following": 41,
   "language_count": 5,
   "stars_total": 6,
@@ -36,24 +36,24 @@
     },
     {
       "name": "FTL-Brasil---Capstone---TCC---GeoPass",
-      "days_ago": 1,
+      "days_ago": 2,
       "language": "Python"
     },
     {
       "name": "Portfolio",
-      "days_ago": 40,
+      "days_ago": 41,
       "language": "HTML"
     },
     {
       "name": "SIPAT-AVALIAC-O",
-      "days_ago": 151,
+      "days_ago": 152,
       "language": "CSS"
     },
     {
       "name": "Quiz-SIPAT",
-      "days_ago": 152,
+      "days_ago": 153,
       "language": "JavaScript"
     }
   ],
-  "contribution_streak": 1
+  "contribution_streak": 0
 }
